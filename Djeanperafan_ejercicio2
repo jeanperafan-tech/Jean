@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+void modificarArreglo(int *arreglo, int dimencion){
+	
+	for (int i =0; i < dimencion; i++){
+		arreglo [i]*=2;
+	}
+}
+	
+int main (){
+	int numeros[] = {1,2,3,4,5,6};
+	int dimencion = 5;
+	
+	modificarArreglo(numeros,dimencion);
+	
+	for (int i=0; i<dimencion; i++){
+		printf ("el elemento: [%d] contiene %d\n", i, numeros[i]);
+		
+	}
+	return 0;
+}
